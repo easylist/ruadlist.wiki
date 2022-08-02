@@ -8,7 +8,7 @@
 
 [RU AdList for uBlock Origin](https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/easylist/ruadlist/master/RuAdList-uBO.txt&title=RU%20AdList%20for%20uBO%20only) - только для uBlock Origin.
 
-[RU AdList: Counters](https://subscribe.adblockplus.org/?location=https://easylist-downloads.adblockplus.org/cntblock.txt&title=RU%20AdList:%20Counters) - блокировка в рунете счётчиков интернет-статистики.
+[RU AdList: Counters](https://subscribe.adblockplus.org/?location=https://easylist-downloads.adblockplus.org/cntblock.txt&title=RU%20AdList:%20Counters) - блокировка в рунете счётчиков интернет-статистики. При использовании в uBlock Origin отрабатывает код, аналогичный по своему действию и назначению коду, содержащемуся в скрипте RU AdList JS Fixes. При подключении Counters пользователям uBO+FF на сайтах яндекса потребуется [Scriptlet Doctor](https://github.com/JustOff/scriptlet-doctor).
 
 [RU AdList: BitBlock](https://subscribe.adblockplus.org/?location=https://easylist-downloads.adblockplus.org/bitblock.txt&title=RU%20AdList:%20BitBlock) - блокировка в рунете анонсов и стороннего социального контента, перед подключением рекомендуется ознакомиться с [описанием](https://forums.lanik.us/viewtopic.php?f=102&t=22512).
 
@@ -16,6 +16,6 @@
 
 **Дополнения**
 
-[RU AdList JS Fixes](https://greasyfork.org/ru/scripts/19993-ru-adlist-js-fixes) - вспомогательный скрипт для подчистки сайтов после Adblock Plus / uBlock Origin со списком фильтров RU AdList.
+[RU AdList JS Fixes](https://greasyfork.org/ru/scripts/19993-ru-adlist-js-fixes) - вспомогательный скрипт для подчистки сайтов после Adblock Plus / AdBlock со списком фильтров RU AdList.
 
-[RU AdList CSS Fixes](https://userstyles.org/styles/101141/ru-adlist-css-fixes) - пакет стилей, которые невозможно применить средствами Adblock Plus, но которые необходимы для более корректного отображения отдельных сайтов, и блокировки на них рекламы. Только для Adblock Plus, AdBlock и прочих блокировщиков на движке ABP. Для uBlock Origin не требуется, поскольку входит в состав фильтра RU AdList для этого расширения.
+[RU AdList CSS Fixes](https://raw.githubusercontent.com/easylist/ruadlist/master/ruadlist-fixes.user.css) - пакет стилей, которые невозможно применить средствами Adblock Plus, но которые необходимы для более корректного отображения отдельных сайтов, и блокировки на них рекламы. Только для Adblock Plus, AdBlock и прочих блокировщиков на движке ABP. Для uBlock Origin не требуется, поскольку входит в состав фильтра RU AdList для этого расширения. Для использования потребуется предварительно установить расширение [Stylus](https://add0n.com/stylus.html).
