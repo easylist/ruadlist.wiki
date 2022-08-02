@@ -6,7 +6,7 @@
 
 [RU AdList classic](https://subscribe.adblockplus.org/?location=https://easylist-downloads.adblockplus.org/advblock.txt&title=RU%20AdList&requiresLocation=https://easylist-downloads.adblockplus.org/easylist.txt&requiresTitle=EasyList) - для Adblock Plus, AdBlock и прочих блокировщиков на движке ABP.
 
-[RU AdList for uBlock Origin](https://subscribe.adblockplus.org/?location=https://easylist-downloads.adblockplus.org/advblock%2Bcssfixes.txt&title=RU%20AdList%20for%20uBlock%20Origin) - только для uBlock Origin.
+[RU AdList for uBlock Origin](https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/easylist/ruadlist/master/RuAdList-uBO.txt&title=RU%20AdList%20for%20uBO%20only) - только для uBlock Origin.
 
 [RU AdList: Counters](https://subscribe.adblockplus.org/?location=https://easylist-downloads.adblockplus.org/cntblock.txt&title=RU%20AdList:%20Counters) - блокировка в рунете счётчиков интернет-статистики.
 
