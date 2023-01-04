@@ -8,7 +8,7 @@
 
 [RU AdList for uBlock Origin](https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/easylist/ruadlist/master/RuAdList-uBO.txt&title=RU%20AdList%20for%20uBO%20only) - только для uBlock Origin.
 
-[RU AdList: Counters](https://subscribe.adblockplus.org/?location=https://easylist-downloads.adblockplus.org/cntblock.txt&title=RU%20AdList:%20Counters) - блокировка в рунете счётчиков интернет-статистики. При использовании в uBlock Origin отрабатывает код, аналогичный по своему действию и назначению коду, содержащемуся в скрипте RU AdList JS Fixes. При подключении Counters пользователям uBO+FF на сайтах яндекса потребуется [Scriptlet Doctor](https://github.com/JustOff/scriptlet-doctor).
+[RU AdList: Counters](https://subscribe.adblockplus.org/?location=https://easylist-downloads.adblockplus.org/cntblock.txt&title=RU%20AdList:%20Counters) - блокировка в рунете счётчиков интернет-статистики. При использовании в uBlock Origin отрабатывает код, аналогичный по своему действию и назначению коду, содержащемуся в скрипте RU AdList JS Fixes. При подключении Counters пользователям uBO+FF на сайтах яндекса потребуется [Scriptlet Doctor](https://github.com/JustOff/scriptlet-doctor). Начиная с uBlock Origin 1.46.0 и новее - Scriptlet Doctor уже не нужен.
 
 [RU AdList: BitBlock](https://subscribe.adblockplus.org/?location=https://easylist-downloads.adblockplus.org/bitblock.txt&title=RU%20AdList:%20BitBlock) - блокировка в рунете анонсов и стороннего социального контента, перед подключением рекомендуется ознакомиться с [описанием](https://forums.lanik.us/viewtopic.php?f=102&t=22512).
 
