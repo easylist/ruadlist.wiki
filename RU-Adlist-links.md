@@ -20,4 +20,4 @@
 
 [RU AdList CSS Fixes](https://raw.githubusercontent.com/easylist/ruadlist/master/ruadlist-fixes.user.css) - пакет стилей, которые невозможно применить средствами Adblock Plus, но которые необходимы для более корректного отображения отдельных сайтов, и блокировки на них рекламы. Только для Adblock Plus, AdBlock и прочих блокировщиков на движке ABP. Для uBlock Origin не требуется, поскольку входит в состав фильтра RU AdList для этого расширения. Для использования потребуется предварительно установить расширение [Stylus](https://add0n.com/stylus.html).
 
-Для пользователей uBlock Origin есть возможность загрузить готовый [файл конфигурации](https://github.com/easylist/ruadlist/files/11516916/uBO_Recommend_Settings.txt). Для её установки нужно в панели управления uBlock Origin открыть вкладку "Настройки" и воспользоваться функцией "Восстановить из файла".
+Для пользователей uBlock Origin есть возможность загрузить готовый [файл конфигурации](https://github.com/easylist/ruadlist/files/11149930/uBO_Recommend_Settings.txt). Для её установки нужно в панели управления uBlock Origin открыть вкладку "Настройки" и воспользоваться функцией "Восстановить из файла".
