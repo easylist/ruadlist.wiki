@@ -22,5 +22,6 @@
 
 У пользователей uBlock Origin и uBlock Origin Lite есть возможность загрузить готовые файлы с рекомендованными настройками. Для установки нужно в панели управления uBO/uBOL открыть вкладку "Настройки" и воспользоваться функцией "Восстановить".
 
-[Файл конфигурации uBlock Origin](https://github.com/user-attachments/files/27442178/uBO_Recommend_Settings_2026.2.txt).
+[Файл конфигурации uBlock Origin](https://github.com/user-attachments/files/27442178/uBO_Recommend_Settings_2026.2.txt)
+
 [Файл конфигурации uBlock Origin Lite](https://github.com/user-attachments/files/32851711/uBOL_Recommend_Settings_2026.json)
